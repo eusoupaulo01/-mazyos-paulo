@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel — Nome negativado sem explicação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f6f4ef; --charcoal:#1a160c; --charcoal-muted:rgba(26,22,12,.68);
+    --gold:#c9a227; --gold-deep:#8a6a1f; --ink:#0b0906; --ink-2:#141008;
+    --white:#faf8f3; --white-muted:rgba(250,248,243,.68);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#333;font-family:"Inter",sans-serif}
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:72px 80px;margin:0 auto 40px auto;}
+  .bg-dark{background:var(--ink);} .bg-cream{background:var(--cream);} .bg-gold{background:var(--gold);}
+  .row-top{display:flex;align-items:center;justify-content:space-between}
+  .logo-mark{height:56px;width:auto;display:block}
+  .counter{font-family:"Inter";font-weight:600;font-size:15px;letter-spacing:.18em}
+  .bg-dark .counter{color:var(--white-muted)} .bg-cream .counter{color:var(--charcoal-muted)} .bg-gold .counter{color:var(--charcoal-muted)}
+  .eyebrow{font-family:"Inter";font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.26em;color:var(--gold);margin-bottom:22px}
+  .bg-dark .eyebrow{color:var(--gold)}
+  .rule{width:72px;height:4px;background:var(--gold);border-radius:2px;margin:26px 0 30px 0}
+  .bg-gold .rule{background:var(--charcoal)}
+  h1{font-family:"Playfair Display";font-weight:800;font-size:78px;line-height:1.08;letter-spacing:-.01em;color:var(--white)}
+  h2{font-family:"Playfair Display";font-weight:700;font-size:56px;line-height:1.14;letter-spacing:-.005em;color:var(--charcoal)}
+  .bg-dark h2{color:var(--white)}
+  p.lead{font-family:"Inter";font-weight:500;font-size:26px;line-height:1.5;color:var(--white-muted);margin-top:24px;max-width:820px}
+  p.body{font-family:"Inter";font-weight:500;font-size:26px;line-height:1.55;color:var(--charcoal-muted);margin-top:6px;max-width:840px}
+  .bg-dark p.body{color:var(--white-muted)}
+  .handle{font-family:"Inter";font-weight:600;font-size:19px;color:var(--gold);letter-spacing:.02em}
+  .content{display:flex;flex-direction:column;justify-content:center;flex:1}
+  .wave{position:absolute;pointer-events:none}
+  .footer-row{display:flex;flex-direction:column;gap:8px}
+  .quote-mark{font-family:"Playfair Display";font-weight:800;font-size:220px;color:rgba(201,162,39,.22);line-height:1;margin-bottom:-40px}
+  .quote-text{font-family:"Playfair Display";font-weight:700;font-size:46px;line-height:1.28;color:var(--white);max-width:860px}
+  .quote-attr{margin-top:34px;font-family:"Inter";font-weight:600;font-size:20px;color:var(--gold)}
+  .quote-attr span{display:block;font-weight:400;color:var(--white-muted);font-size:16px;margin-top:4px;letter-spacing:.04em}
+  .cta-center{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;text-align:center}
+  .cta-center .logo-full{width:340px;height:auto;margin-bottom:44px}
+  .cta-center h2{font-size:52px;text-align:center;color:var(--white)}
+  .cta-btn{margin-top:40px;background:var(--gold);color:var(--charcoal);font-family:"Inter";font-weight:700;font-size:22px;padding:20px 48px;border-radius:8px;letter-spacing:.01em}
+  .cta-center .handle{margin-top:28px;font-size:20px;color:var(--white-muted)}
+  .cta-center .cidade{font-family:"Inter";font-weight:500;font-size:16px;color:var(--white-muted);letter-spacing:.12em;text-transform:uppercase;margin-top:6px}
+</style>
+</head>
+<body>
+
+<div class="slide bg-dark">
+  <div class="row-top"><img class="logo-mark" src="logo-mark.png"><div class="counter">01/07</div></div>
+  <div class="content">
+    <div class="eyebrow">Direito Cível</div>
+    <h1>Seu nome foi negativado sem aviso?</h1>
+    <p class="lead">Isso pode não ser legal — veja o que checar.</p>
+  </div>
+  <div class="footer-row"><div class="handle">@dr.carlosjunioradvocacia</div></div>
+  <svg class="wave" style="bottom:-60px;right:-80px" width="520" height="260" viewBox="0 0 520 260" fill="none"><path d="M0 180C120 60 260 260 520 100V260H0V180Z" fill="#C9A227" fill-opacity="0.16"/></svg>
+</div>
+
+<div class="slide bg-cream">
+  <div class="row-top"><img class="logo-mark" src="logo-mark.png"><div class="counter">02/07</div></div>
+  <div class="content">
+    <div class="eyebrow">Primeiro passo</div>
+    <h2>Confirme se a dívida é mesmo sua</h2>
+    <div class="rule"></div>
+    <p class="body">Golpe, erro de sistema e cobrança duplicada acontecem mais do que parece. Antes de pagar, vale confirmar a origem da dívida.</p>
+  </div>
+  <div class="footer-row"><div class="handle">@dr.carlosjunioradvocacia</div></div>
+  <svg class="wave" style="top:-70px;left:-90px" width="420" height="260" viewBox="0 0 420 260" fill="none"><path d="M0 60C140 200 280 0 420 120V0H0V60Z" fill="#C9A227" fill-opacity="0.18"/></svg>
+</div>
+
+<div class="slide bg-gold">
+  <div class="row-top"><img class="logo-mark" src="logo-mark.png"><div class="counter">03/07</div></div>
+  <div class="content">
+    <div class="eyebrow" style="color:var(--charcoal)">Seu direito</div>
+    <h2>A empresa precisa avisar antes de negativar</h2>
+    <div class="rule"></div>
+    <p class="body">A lei exige notificação prévia antes da inclusão do seu nome nos cadastros de proteção ao crédito.</p>
+  </div>
+  <div class="footer-row"><div class="handle" style="color:var(--charcoal)">@dr.carlosjunioradvocacia</div></div>
+</div>
+
+<div class="slide bg-cream">
+  <div class="row-top"><img class="logo-mark" src="logo-mark.png"><div class="counter">04/07</div></div>
+  <div class="content">
+    <div class="eyebrow">Se não avisou</div>
+    <h2>A negativação pode ser contestada</h2>
+    <div class="rule"></div>
+    <p class="body">Sem aviso prévio, ou com dívida indevida, dá pra pedir a retirada do nome e, dependendo do caso, indenização.</p>
+  </div>
+  <div class="footer-row"><div class="handle">@dr.carlosjunioradvocacia</div></div>
+  <svg class="wave" style="bottom:-90px;right:-60px" width="380" height="240" viewBox="0 0 380 240" fill="none"><path d="M0 160C100 40 240 240 380 90V240H0V160Z" fill="#C9A227" fill-opacity="0.18"/></svg>
+</div>
+
+<div class="slide bg-dark">
+  <div class="row-top"><img class="logo-mark" src="logo-mark.png"><div class="counter">05/07</div></div>
+  <div class="content">
+    <div class="quote-mark">&ldquo;</div>
+    <div class="quote-text">Quem procura o escritório fala direto comigo. Sem setor de triagem, sem fila de atendimento automático.</div>
+    <div class="quote-attr">Carlos Pereira de Carvalho Júnior<span>OAB/MG</span></div>
+  </div>
+  <div class="footer-row"><div class="handle">@dr.carlosjunioradvocacia</div></div>
+</div>
+
+<div class="slide bg-cream">
+  <div class="row-top"><img class="logo-mark" src="logo-mark.png"><div class="counter">06/07</div></div>
+  <div class="content">
+    <div class="eyebrow">O que fazer</div>
+    <h2>Reúna a documentação e procure orientação</h2>
+    <div class="rule"></div>
+    <p class="body">Print do cadastro negativado, comprovante de pagamento (se houver) e qualquer notificação recebida ajudam bastante o advogado a agir rápido.</p>
+  </div>
+  <div class="footer-row"><div class="handle">@dr.carlosjunioradvocacia</div></div>
+  <svg class="wave" style="top:-60px;right:-100px" width="440" height="260" viewBox="0 0 440 260" fill="none"><path d="M0 80C160 220 300 20 440 140V0H0V80Z" fill="#C9A227" fill-opacity="0.18"/></svg>
+</div>
+
+<div class="slide bg-dark">
+  <div class="row-top"><div></div><div class="counter">07/07</div></div>
+  <div class="cta-center">
+    <img class="logo-full" src="logo-full.png">
+    <h2>Fala comigo no WhatsApp</h2>
+    <div class="cta-btn">Chamar agora</div>
+    <div class="handle">@dr.carlosjunioradvocacia</div>
+    <div class="cidade">São Francisco · MG</div>
+  </div>
+  <div></div>
+  <svg class="wave" style="bottom:-80px;left:-100px" width="480" height="240" viewBox="0 0 480 240" fill="none"><path d="M0 160C140 40 320 240 480 100V240H0V160Z" fill="#C9A227" fill-opacity="0.14"/></svg>
+</div>
+
+</body>
+</html>
